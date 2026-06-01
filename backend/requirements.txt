@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+google-genai
+pandas
+scikit-learn
+scipy
+lightgbm
+pulp
